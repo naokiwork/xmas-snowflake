@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#1d4e89">
+  <title>雪の結晶メーカー ❄️ 切って、ひらいて</title>
+  <meta name="description" content="折りたたんだ紙をはさみで切って、ひらくと世界にひとつの雪の結晶。画像で保存できます。">
+  <meta property="og:title" content="雪の結晶メーカー ❄️ 切って、ひらいて">
+  <meta property="og:description" content="折った紙を切ってひらくと、世界にひとつの雪の結晶。">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>❄️ 雪の結晶メーカー</h1>
+      <p class="sub">折った紙を指でなぞって切ると、ひらいた形がすぐ見えるよ</p>
+    </header>
+
+    <div class="stage">
+      <section class="paper-box">
+        <h2>✂️ 折った紙</h2>
+        <canvas id="paper" aria-label="折りたたんだ紙。なぞって切る"></canvas>
+      </section>
+      <section class="flake-box">
+        <h2>❄️ ひらくと…</h2>
+        <canvas id="flake" aria-label="できあがりの雪の結晶"></canvas>
+      </section>
+    </div>
+
+    <div class="tools" role="toolbar" aria-label="道具">
+      <button type="button" class="tool" data-tool="cut" aria-pressed="true">✂️ はさみ</button>
+      <button type="button" class="tool" data-tool="punch" aria-pressed="false">⚪ 穴あけ</button>
+      <button type="button" class="tool icon" id="btnUndo" aria-label="1つ戻す">↶</button>
+      <button type="button" class="tool icon" id="btnClear" aria-label="紙をあたらしくする">🗑</button>
+      <button type="button" class="tool" id="btnRandom">🎲 おまかせ</button>
+    </div>
+    <p class="tip" id="tip">✂️ はさみ：紙の上をぐるっとなぞって囲むと、その部分が切りとられます</p>
+    <button type="button" class="btn-main" id="btnOpen">❄️ ひらいて完成！</button>
+  </main>
+
+  <div class="modal" id="done" hidden>
+    <div class="card">
+      <canvas id="final" aria-label="完成した雪の結晶"></canvas>
+      <div class="colors" id="colors" aria-label="背景の色"></div>
+      <div class="btns">
+        <button type="button" class="btn-main" id="btnSave">📷 画像を保存</button>
+        <button type="button" class="btn-sub" id="btnShare">📤 シェア</button>
+        <button type="button" class="btn-sub" id="btnBack">もっと切る</button>
+        <button type="button" class="btn-sub" id="btnNew">あたらしい紙で</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

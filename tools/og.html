@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><title>og</title>
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;color:#fff;background:linear-gradient(135deg,#14365f,#2b6cb0);position:relative}
+  .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.55) 1.5px,transparent 2px);background-size:46px 46px;opacity:.35}
+  .txt{position:absolute;left:80px;top:0;bottom:0;width:560px;display:flex;flex-direction:column;justify-content:center}
+  .e{font-size:96px;line-height:1}
+  h1{font-size:84px;line-height:1.15;margin:18px 0 22px;letter-spacing:.02em;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+  p{font-size:34px;line-height:1.5;margin:0;color:#bfe0ff;font-weight:bold}
+  .phone{position:absolute;right:110px;top:40px;width:255px;height:552px;border-radius:36px;overflow:hidden;box-shadow:0 0 0 10px #111,0 30px 60px rgba(0,0,0,.5);background:#000;transform:rotate(3deg)}
+  iframe{width:375px;height:812px;border:0;transform:scale(.68);transform-origin:0 0}
+</style></head><body>
+<div class="dots"></div>
+<div class="txt"><div class="e">❄️</div><h1>雪の結晶<br>メーカー</h1><p>折った紙を切って、ひらくと<br>世界にひとつの結晶</p></div>
+<div class="phone"><iframe id="f" src="../public/index.html"></iframe></div>
+<script>
+  const f=document.getElementById('f');
+  f.addEventListener('load',()=>{ const w=f.contentWindow, d=w.document; try{ w.localStorage.clear();  }catch(e){ document.title='ERR '+e.message; } });
+</script>
+</body></html>
