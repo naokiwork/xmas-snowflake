@@ -8,10 +8,16 @@
   <meta name="description" content="折りたたんだ紙をはさみで切って、ひらくと世界にひとつの雪の結晶。画像で保存できます。">
   <meta property="og:title" content="雪の結晶メーカー ❄️ 切って、ひらいて">
   <meta property="og:description" content="折った紙を切ってひらくと、世界にひとつの雪の結晶。">
-  <meta property="og:image" content="/og.png">
+  <meta property="og:image" content="https://xmas-snowflake.naokiondawork.workers.dev/og.png">
+  <meta property="og:url" content="https://xmas-snowflake.naokiondawork.workers.dev/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:image" content="https://xmas-snowflake.naokiondawork.workers.dev/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="雪の結晶">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <main class="app">
@@ -40,6 +46,7 @@
     </div>
     <p class="tip" id="tip">✂️ はさみ：紙の上をぐるっとなぞって囲むと、その部分が切りとられます</p>
     <button type="button" class="btn-main" id="btnOpen">❄️ ひらいて完成！</button>
+    <p class="hub-foot"><a class="hub-link" href="https://xmas-hub.naokiondawork.workers.dev/">🎁 ほかのクリスマスアプリ</a></p>
   </main>
 
   <div class="modal" id="done" hidden>
@@ -52,6 +59,7 @@
         <button type="button" class="btn-sub" id="btnBack">もっと切る</button>
         <button type="button" class="btn-sub" id="btnNew">あたらしい紙で</button>
       </div>
+      <a class="hub-link" href="https://xmas-hub.naokiondawork.workers.dev/">🎁 ほかのクリスマスアプリ</a>
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
